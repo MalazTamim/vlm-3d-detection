@@ -1,0 +1,9 @@
+data/
+cache/
+outputs/
+*.pt
+*.pth
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+logs/

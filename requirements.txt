@@ -1,0 +1,13 @@
+# stages 2-4 (VLM, lifting, evaluation, visualization). Stage 1 (DVGT-2) runs in DVGT's own environment:
+# https://github.com/wzzheng/DVGT#installation (+ nuscenes-devkit).
+torch>=2.4            # with torchvision (Qwen3-VL's processor needs it); see README
+torchvision
+transformers>=4.57   # Qwen3-VL
+accelerate
+pillow
+numpy
+scipy
+scikit-learn
+opencv-python-headless
+nuscenes-devkit
+pyquaternion
